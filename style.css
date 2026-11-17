@@ -87,9 +87,20 @@ header {
 .logo-img {
     height: 48px;
     width: auto;
-    max-width: 150px;
     object-fit: contain;
     display: block;
+}
+
+.logo-project {
+    height: 48px;
+    max-width: 48px;
+}
+
+.logo-eu {
+    height: 36px;
+    max-width: 180px;
+    padding-left: 12px;
+    border-left: 1px solid rgba(0, 0, 0, 0.15);
 }
 
 /* Mobile Hamburger Toggle Button */
@@ -710,7 +721,17 @@ div.role-card li {
     }
 
     .logo-img {
-        height: 40px;
+        height: 36px;
+    }
+
+    .logo-project {
+        max-width: 36px;
+    }
+
+    .logo-eu {
+        height: 28px;
+        max-width: 140px;
+        padding-left: 8px;
     }
 
     .menu-toggle {
@@ -909,7 +930,17 @@ div.role-card li {
     }
 
     .logo-img {
-        height: 36px;
+        height: 32px;
+    }
+
+    .logo-project {
+        max-width: 32px;
+    }
+
+    .logo-eu {
+        height: 22px;
+        max-width: 110px;
+        padding-left: 6px;
     }
 
     main {
