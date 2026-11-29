@@ -54,66 +54,65 @@
 <body>
 
     <!-- Header Section -->
-    <header>
-        <a href="index.html" class="logo-container" aria-label="Home">
-            <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-img logo-project">
-            <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-img logo-eu">
-        </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="Digital Empathy home">
+                <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-project" width="1024" height="1024">
+                <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-eu" width="1600" height="533">
+            </a>
 
-        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-        </button>
+            <button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
 
-        <!-- Navigation Menu -->
-        <nav class="nav-container">
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-btn">Home</a></li>
-                <li><a href="about.html" class="nav-btn active">About Us</a></li>
-                <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
-                <li><a href="activities.html" class="nav-btn">Activities</a></li>
-                <li class="dropdown">
-                    <button type="button" class="nav-btn dropdown-toggle" aria-haspopup="true" aria-expanded="false">Partnerships <span class="dropdown-arrow">▼</span></button>
-                    <div class="dropdown-content">
-                        <a href="turkiye.html">Turkey</a>
-                        <a href="czech.html">Czechia</a>
-                        <a href="italy.html">Italy</a>
-                        <a href="portugal.html">Portugal</a>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-
+            <!-- Navigation Menu -->
+            <nav class="nav-container" id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-btn">Home</a></li>
+                    <li><a href="about.html" class="nav-btn" aria-current="page">About Us</a></li>
+                    <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
+                    <li><a href="activities.html" class="nav-btn">Activities</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="nav-btn dropdown-toggle" aria-controls="partnership-links" aria-expanded="false">Partnerships <span class="dropdown-arrow" aria-hidden="true"></span></button>
+                        <ul class="dropdown-content" id="partnership-links">
+                            <li><a href="turkiye.html">Turkey</a></li>
+                            <li><a href="czech.html">Czechia</a></li>
+                            <li><a href="italy.html">Italy</a></li>
+                            <li><a href="portugal.html">Portugal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <!-- Main Content -->
-    <main>
+    <main id="main-content" class="site-main" tabindex="-1">
 
         <!-- Welcome / Hero Section -->
-        <section class="info-teaser">
-            <h2>Digital Empathy: Raising Awareness and Fostering Cooperation Against Cyberbullying</h2>
+        <section class="page-header about-intro">
+            <p class="eyebrow">About us</p>
+            <h1>Digital Empathy: Raising Awareness and Fostering Cooperation Against Cyberbullying</h1>
             <p>
                 This project is designed to empower students to exist safely and responsibly in the digital world. Our goal is not only to provide young people with technical digital skills, but also to raise conscious individuals against cyberbullying by strengthening feelings of empathy, respect, and social responsibility. Through interactive activities, family engagement, teacher training, and transnational partnerships, students learn to recognize digital threats, protect themselves, and support others. In this way, a sustainable framework is created for a resilient and empathetic generation equipped with digital citizenship awareness.
             </p>
-            <p style="margin-top: 15px;">
+            <p>
                 The project equips children and youth in the following key domains:
             </p>
-            <ul style="margin: 10px 0 0 20px; line-height: 1.8;">
-                <li>💻 Digital literacy skills</li>
-                <li>🛡️ Online safety and data privacy</li>
-                <li>❤️ Empathy, respect, and positive digital communication</li>
-                <li>🤝 Collaboration and intercultural understanding</li>
+            <ul>
+                <li>Digital literacy skills</li>
+                <li>Online safety and data privacy</li>
+                <li>Empathy, respect, and positive digital communication</li>
+                <li>Collaboration and intercultural understanding</li>
             </ul>
         </section>
 
         <!-- Project Objectives -->
         <section class="info-teaser">
-            <h2>🎯 Project Objectives</h2>
+            <h2>Project Objectives</h2>
             <p>
                 Beyond acquiring technical digital capabilities, the project aims to:
             </p>
-            <ul style="margin: 10px 0 15px 20px; line-height: 1.8;">
+            <ul>
                 <li>Recognize, prevent, and respond to cyberbullying effectively</li>
                 <li>Cultivate emotional resilience and positive peer relationships</li>
                 <li>Foster respectful and ethical digital habits</li>
@@ -124,54 +123,48 @@
             </p>
         </section>
 
-        <!-- Information Cards Section -->
-        <section class="activities-section">
-            <div class="cards-container">
+        <div class="editorial-sections">
 
-                <!-- Target Audience Card -->
-                <div class="role-card card-students">
-                    <div>
-                        <h3>👥 Target Audience</h3>
-                        <ul>
-                            <li>Students aged 10–14 (with particular focus on disadvantaged backgrounds, special educational needs, and migrant students)</li>
-                            <li>👨‍🏫 Teachers (professional development on cyber safety and digital pedagogy)</li>
-                            <li>👨‍👩‍👧‍👦 Parents (practical guidance on supporting children)</li>
-                            <li>👥 School communities and local educational stakeholders</li>
-                        </ul>
-                    </div>
+            <section class="editorial-row">
+                <h2>Target Audience</h2>
+                <div>
+                    <ul>
+                        <li>Students aged 10–14 (with particular focus on disadvantaged backgrounds, special educational needs, and migrant students)</li>
+                        <li>Teachers (professional development on cyber safety and digital pedagogy)</li>
+                        <li>Parents (practical guidance on supporting children)</li>
+                        <li>School communities and local educational stakeholders</li>
+                    </ul>
                 </div>
+            </section>
 
-                <!-- Why This Project Card -->
-                <div class="role-card card-teachers">
-                    <div>
-                        <h3>📊 Why This Project?</h3>
-                        <p>Recent studies demonstrate that cyberbullying is on a sharp rise:</p>
-                        <ul>
-                            <li>27% of students report experiencing cyberbullying firsthand</li>
-                            <li>The majority of adolescents do not feel entirely safe online</li>
-                            <li>60% of teachers express a need for professional training in cybersecurity and empathy education</li>
-                            <li>Parents increasingly look for clear guidance to address internet-related risks</li>
-                        </ul>
-                    </div>
+            <section class="editorial-row">
+                <h2>Why This Project?</h2>
+                <div>
+                    <p>Recent studies demonstrate that cyberbullying is on a sharp rise:</p>
+                    <ul>
+                        <li><strong>27%</strong> of students report experiencing cyberbullying firsthand</li>
+                        <li>The majority of adolescents do not feel entirely safe online</li>
+                        <li><strong>60%</strong> of teachers express a need for professional training in cybersecurity and empathy education</li>
+                        <li>Parents increasingly look for clear guidance to address internet-related risks</li>
+                    </ul>
                 </div>
+            </section>
 
-                <!-- How We Implement Card -->
-                <div class="role-card card-parents">
-                    <div>
-                        <h3>🧠 How We Implement It</h3>
-                        <ul>
-                            <li>📚 Digital safety educational modules</li>
-                            <li>🎭 Empathy and emotional resilience workshops</li>
-                            <li>🌍 Transnational student mobilities and collaborative activities</li>
-                            <li>🎤 Student-led awareness campaigns</li>
-                            <li>👨‍🏫 Teacher training seminars and peer-learning sessions</li>
-                            <li>👪 Family awareness workshops</li>
-                        </ul>
-                    </div>
+            <section class="editorial-row">
+                <h2>How We Implement It</h2>
+                <div>
+                    <ul>
+                        <li>Digital safety educational modules</li>
+                        <li>Empathy and emotional resilience workshops</li>
+                        <li>Transnational student mobilities and collaborative activities</li>
+                        <li>Student-led awareness campaigns</li>
+                        <li>Teacher training seminars and peer-learning sessions</li>
+                        <li>Family awareness workshops</li>
+                    </ul>
                 </div>
+            </section>
 
-            </div>
-        </section>
+        </div>
 
     </main>
 
@@ -182,7 +175,7 @@
         </div>
     </footer>
 
-    <script src="gallery.js"></script>
+    <script src="gallery.js" defer></script>
 </body>
 
 </html>

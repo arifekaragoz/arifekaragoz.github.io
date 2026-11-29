@@ -54,114 +54,102 @@
 <body>
 
     <!-- Header Section -->
-    <header>
-        <a href="index.html" class="logo-container" aria-label="Home">
-            <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-img logo-project">
-            <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-img logo-eu">
-        </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="Digital Empathy home">
+                <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-project" width="1024" height="1024">
+                <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-eu" width="1600" height="533">
+            </a>
 
-        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-        </button>
+            <button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
 
-        <!-- Navigation Menu -->
-        <nav class="nav-container">
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-btn">Home</a></li>
-                <li><a href="about.html" class="nav-btn">About Us</a></li>
-                <li><a href="cyber-bullying.html" class="nav-btn active">Cyberbullying</a></li>
-                <li><a href="activities.html" class="nav-btn">Activities</a></li>
-                <li class="dropdown">
-                    <button type="button" class="nav-btn dropdown-toggle" aria-haspopup="true" aria-expanded="false">Partnerships <span class="dropdown-arrow">▼</span></button>
-                    <div class="dropdown-content">
-                        <a href="turkiye.html">Turkey</a>
-                        <a href="czech.html">Czechia</a>
-                        <a href="italy.html">Italy</a>
-                        <a href="portugal.html">Portugal</a>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-
+            <!-- Navigation Menu -->
+            <nav class="nav-container" id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-btn">Home</a></li>
+                    <li><a href="about.html" class="nav-btn">About Us</a></li>
+                    <li><a href="cyber-bullying.html" class="nav-btn" aria-current="page">Cyberbullying</a></li>
+                    <li><a href="activities.html" class="nav-btn">Activities</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="nav-btn dropdown-toggle" aria-controls="partnership-links" aria-expanded="false">Partnerships <span class="dropdown-arrow" aria-hidden="true"></span></button>
+                        <ul class="dropdown-content" id="partnership-links">
+                            <li><a href="turkiye.html">Turkey</a></li>
+                            <li><a href="czech.html">Czechia</a></li>
+                            <li><a href="italy.html">Italy</a></li>
+                            <li><a href="portugal.html">Portugal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <!-- Main Content -->
-    <main>
+    <main id="main-content" class="site-main" tabindex="-1">
 
         <section class="page-header">
-            <h1>🛡️ Cyberbullying and Mindful Internet Use</h1>
+            <h1>Cyberbullying and Mindful Internet Use</h1>
             <p>Recognizing the threats in the digital world and understanding the root causes and consequences of cyberbullying is the crucial first step toward creating an empathy-based, safe digital environment.</p>
         </section>
 
-        <!-- Information Cards Section -->
-        <section class="activities-section">
+        <div class="reading-sections">
+            <section class="reading-section reading-illustrated">
+                <div>
+                    <h2>What Is Cyberbullying?</h2>
+                    <p>Today, information and communication technologies (the Internet, smartphones, computers, etc.) that facilitate rapid access to information and effortless communication have become an indispensable part of our daily lives. While these technologies offer immense opportunities, irresponsible or malicious use can cause severe adverse outcomes.</p>
 
-            <div class="cards-container">
-
-                <!-- Definition Card -->
-                <div class="role-card card-students">
-                    <div>
-                        <h3>WHAT IS CYBERBULLYING?</h3>
-                        <p>Today, information and communication technologies (the Internet, smartphones, computers, etc.) that facilitate rapid access to information and effortless communication have become an indispensable part of our daily lives. While these technologies offer immense opportunities, irresponsible or malicious use can cause severe adverse outcomes.</p>
-
-                        <img class="image" src="img/siber-zorbalik1.png" alt="Cyberbullying Illustration" style="max-height: 220px; object-fit: contain;" loading="lazy">
-
-                        <p><strong>Cyberbullying;</strong> refers to the deliberate, repeated use of information and communication technologies by an individual or group to harm, intimidate, humiliate, harass, or exclude others.</p>
-                    </div>
+                    <p><strong>Cyberbullying</strong> refers to the deliberate, repeated use of information and communication technologies by an individual or group to harm, intimidate, humiliate, harass, or exclude others.</p>
                 </div>
+                <img class="image" src="img/siber-zorbalik1.png" alt="Cyberbullying Illustration" loading="lazy">
+            </section>
 
-                <!-- Behaviors Card -->
-                <div class="role-card card-teachers">
-                    <div>
-                        <h3>Which Behaviors Constitute Cyberbullying?</h3>
-                        <ul>
-                            <li>Taking photos or videos of individuals without consent and sharing them online</li>
-                            <li>Using abusive, derogatory, insulting, or offensive language on digital platforms</li>
-                            <li>Creating fake profiles or accounts in someone else's name to impersonate them</li>
-                            <li>Intimidating, threatening, or blackmailing individuals in cyberspace</li>
-                            <li>Publishing an individual's private or sensitive information without consent (doxxing)</li>
-                            <li>Creating defamatory, humiliating social media groups or hate pages targeting someone</li>
-                            <li>Organizing collective campaigns to isolate, exclude, or report-block an individual</li>
-                        </ul>
+            <section class="reading-section reading-illustrated">
+                <div>
+                    <h2>Which Behaviors Constitute Cyberbullying?</h2>
+                    <ul>
+                        <li>Taking photos or videos of individuals without consent and sharing them online</li>
+                        <li>Using abusive, derogatory, insulting, or offensive language on digital platforms</li>
+                        <li>Creating fake profiles or accounts in someone else's name to impersonate them</li>
+                        <li>Intimidating, threatening, or blackmailing individuals in cyberspace</li>
+                        <li>Publishing an individual's private or sensitive information without consent (doxxing)</li>
+                        <li>Creating defamatory, humiliating social media groups or hate pages targeting someone</li>
+                        <li>Organizing collective campaigns to isolate, exclude, or report-block an individual</li>
+                    </ul>
 
-                        <img class="image" src="img/siber-zorbalik2.png" alt="Cyberbullying Behaviors" style="max-height: 220px; object-fit: contain;" loading="lazy">
-                    </div>
+                    <img class="image" src="img/siber-zorbalik2.png" alt="Cyberbullying Behaviors" loading="lazy">
                 </div>
+                <img class="image" src="img/siber-zorbalik2.png" alt="Cyberbullying Behaviors" loading="lazy">
+            </section>
 
-                <!-- Causes Card -->
-                <div class="role-card card-parents">
-                    <div>
-                        <h3>Causes of Cyberbullying</h3>
-                        <ul>
-                            <li>Misguided belief that hurtful actions are just harmless fun, jokes, or banter</li>
-                            <li>Channelling unexpressed real-life frustration, anger, or insecurity into online spaces</li>
-                            <li>The illusion of detachment and impunity provided by perceived anonymity</li>
-                            <li>The desire to gain dominance, peer status, or social clout among peers</li>
-                            <li>Erosion of empathy due to the lack of face-to-face contact and visible emotional reaction</li>
-                            <li>The misconception that digital spaces lack real supervision, rules, or consequences</li>
-                            <li>Jealousy, resentment, and retaliatory impulses</li>
-                        </ul>
-                    </div>
+            <section class="reading-section">
+                <div>
+                    <h2>Causes of Cyberbullying</h2>
+                    <ul>
+                        <li>Misguided belief that hurtful actions are just harmless fun, jokes, or banter</li>
+                        <li>Channelling unexpressed real-life frustration, anger, or insecurity into online spaces</li>
+                        <li>The illusion of detachment and impunity provided by perceived anonymity</li>
+                        <li>The desire to gain dominance, peer status, or social clout among peers</li>
+                        <li>Erosion of empathy due to the lack of face-to-face contact and visible emotional reaction</li>
+                        <li>The misconception that digital spaces lack real supervision, rules, or consequences</li>
+                        <li>Jealousy, resentment, and retaliatory impulses</li>
+                    </ul>
                 </div>
+            </section>
 
-                <!-- Consequences Card -->
-                <div class="role-card card-parents">
-                    <div>
-                        <h3>Consequences of Cyberbullying</h3>
-                        <ul>
-                            <li>Cyberbullying leaves severe emotional, psychological, and social trauma.</li>
-                            <li>Victims frequently experience depression, persistent anxiety, loneliness, panic, and reduced self-worth.</li>
-                            <li>It can manifest in physical and somatic symptoms including sleep disorders, chronic migraines, and nausea.</li>
-                            <li>Students often exhibit attention deficits, steep declines in academic performance, and school avoidance.</li>
-                            <li>Tendency to withdraw from family and friendship circles, leading to severe social isolation.</li>
-                        </ul>
-                    </div>
+            <section class="reading-section">
+                <div>
+                    <h2>Consequences of Cyberbullying</h2>
+                    <ul>
+                        <li>Cyberbullying leaves severe emotional, psychological, and social trauma.</li>
+                        <li>Victims frequently experience depression, persistent anxiety, loneliness, panic, and reduced self-worth.</li>
+                        <li>It can manifest in physical and somatic symptoms including sleep disorders, chronic migraines, and nausea.</li>
+                        <li>Students often exhibit attention deficits, steep declines in academic performance, and school avoidance.</li>
+                        <li>Tendency to withdraw from family and friendship circles, leading to severe social isolation.</li>
+                    </ul>
                 </div>
-
-            </div>
-        </section>
+            </section>
+        </div>
 
     </main>
 
@@ -172,7 +160,7 @@
         </div>
     </footer>
 
-    <script src="gallery.js"></script>
+    <script src="gallery.js" defer></script>
 </body>
 
 </html>

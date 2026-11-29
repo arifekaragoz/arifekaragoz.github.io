@@ -53,39 +53,37 @@
 
 <body>
 
-    <header>
-        <a href="index.html" class="logo-container" aria-label="Home">
-            <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-img logo-project">
-            <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-img logo-eu">
-        </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="Digital Empathy home">
+                <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-project" width="1024" height="1024">
+                <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-eu" width="1600" height="533">
+            </a>
 
-        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-        </button>
+            <button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
 
-        <nav class="nav-container">
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-btn">Home</a></li>
-                <li><a href="about.html" class="nav-btn">About Us</a></li>
-                <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
-                <li><a href="activities.html" class="nav-btn">Activities</a></li>
-                <li class="dropdown">
-                    <button type="button" class="nav-btn dropdown-toggle active" aria-haspopup="true" aria-expanded="false">Partnerships <span class="dropdown-arrow">▼</span></button>
-                    <div class="dropdown-content">
-                        <a href="turkiye.html">Turkey</a>
-                        <a href="czech.html">Czechia</a>
-                        <a href="italy.html">Italy</a>
-                        <a href="portugal.html">Portugal</a>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-
+            <nav class="nav-container" id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-btn">Home</a></li>
+                    <li><a href="about.html" class="nav-btn">About Us</a></li>
+                    <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
+                    <li><a href="activities.html" class="nav-btn">Activities</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="nav-btn dropdown-toggle active" aria-controls="partnership-links" aria-expanded="false">Partnerships <span class="dropdown-arrow" aria-hidden="true"></span></button>
+                        <ul class="dropdown-content" id="partnership-links">
+                            <li><a href="turkiye.html">Turkey</a></li>
+                            <li><a href="czech.html">Czechia</a></li>
+                            <li><a href="italy.html">Italy</a></li>
+                            <li><a href="portugal.html" aria-current="page">Portugal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="main-content" class="site-main" tabindex="-1">
         <section class="page-header">
             <h1>🇵🇹 Portugal Partnership Materials</h1>
             <p>Erasmus+ mobility experiences, multinational cooperation report, and project outcomes from our Portuguese partner school team.</p>
@@ -94,7 +92,7 @@
         <!-- MOBILITY REPORT SECTION -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                     <circle cx="12" cy="10" r="3"></circle>
@@ -105,7 +103,7 @@
             <!-- English Text -->
             <div class="mobility-card">
                 <div class="lang-badge">🇬🇧 English</div>
-                <p style="font-style: italic; color: var(--text-dark);">
+                <p>
                     "Within the scope of the Erasmus+ program, four students and two teachers from our school group carried out a mobility visit to the city of Benevento, in Italy.
                     The project’s main objective is to promote a more conscious, ethical, and responsible use of digital media, with a specific focus on preventing and combating cyberbullying.
                     The program included moments of collaborative work with Italian, Czech, and Turkish students, allowing for the sharing of experiences, learning methodologies, and different cultural perspectives.
@@ -115,9 +113,9 @@
             </div>
 
             <!-- Portuguese Original Text -->
-            <div class="mobility-card">
+            <div class="mobility-card" lang="pt">
                 <div class="lang-badge">🇵🇹 Português</div>
-                <p style="font-style: italic; color: var(--text-light);">
+                <p>
                     "No âmbito do programa Erasmus+, quatro alunos e duas docentes do nosso Agrupamento, realizaram uma mobilidade à cidade de Benevento, em Itália.
                     O projeto tem como principal objetivo promover uma utilização mais consciente, ética e responsável dos meios digitais, com foco específico na prevenção e no combate ao cyberbullying.
                     O programa integrou momentos de trabalho colaborativo com estudantes italianos, checos e turcos, permitindo a partilha de experiências, metodologias de aprendizagem e perspetivas culturais distintas.
@@ -131,7 +129,7 @@
         <!-- MOBILITY VIDEOS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <polygon points="23 7 16 12 23 17 23 7"></polygon>
                     <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
@@ -159,7 +157,7 @@
         <!-- PORTUGAL MOBILITY & WORKSHOP PHOTOS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                     <circle cx="8.5" cy="8.5" r="1.5"></circle>
@@ -198,7 +196,7 @@
         <!-- DOCUMENTS AND DOWNLOADS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                     <polyline points="14 2 14 8 20 8"></polyline>
@@ -211,25 +209,25 @@
             <div class="doc-list">
                 <div class="doc-item">
                     <div class="doc-info">
-                        <div class="doc-icon" style="color: #2980b9;">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        <div class="doc-icon">
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
                             </svg>
                         </div>
                         <div>
-                            <div class="doc-title">Benevento Mobility Project Report & Video Script</div>
+                            <div class="doc-title">Benevento Mobility Project Report &amp; Video Script</div>
                             <div class="doc-size">Word Document • DOCX • 15 KB</div>
                         </div>
                     </div>
-                    <a href="docs/portugal/Text to go with benevento mobility video.docx" class="btn-download" download>Download</a>
+                    <a href="docs/portugal/Text to go with benevento mobility video.docx" class="action" download aria-label="Download Benevento Mobility Project Report &amp; Video Script">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -237,16 +235,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Joint Activity: Amanda's Case Workshop</div>
-                            <div class="doc-size">Group Activity: Amanda's Case • PDF Document • 353 KB</div>
+                            <div class="doc-size">PDF Document • 353 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/workshop.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/workshop.pdf" class="action" download aria-label="Download Joint Activity: Amanda's Case Workshop">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -254,10 +252,10 @@
                         </div>
                         <div>
                             <div class="doc-title">Cyberbullying and Digital Skills Handbook</div>
-                            <div class="doc-size">Understanding Cyberbullying and Digital Skills • PDF Document • 3.7 MB</div>
+                            <div class="doc-size">PDF Document • 3.7 MB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/dealing.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/dealing.pdf" class="action" download aria-label="Download Cyberbullying and Digital Skills Handbook">Download</a>
                 </div>
             </div>
         </section>
@@ -270,7 +268,7 @@
         </div>
     </footer>
 
-    <script src="gallery.js"></script>
+    <script src="gallery.js" defer></script>
 </body>
 
 </html>

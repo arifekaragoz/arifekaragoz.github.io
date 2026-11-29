@@ -57,47 +57,48 @@
 
 <body>
 
-    <header>
-        <a href="index.html" class="logo-container" aria-label="Home">
-            <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-img logo-project">
-            <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-img logo-eu">
-        </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="Digital Empathy home">
+                <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-project" width="1024" height="1024">
+                <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-eu" width="1600" height="533">
+            </a>
 
-        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-        </button>
+            <button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
 
-        <nav class="nav-container">
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-btn active">Home</a></li>
-                <li><a href="about.html" class="nav-btn">About Us</a></li>
-                <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
-                <li><a href="activities.html" class="nav-btn">Activities</a></li>
-                <li class="dropdown">
-                    <button type="button" class="nav-btn dropdown-toggle" aria-haspopup="true" aria-expanded="false">Partnerships <span class="dropdown-arrow">▼</span></button>
-                    <div class="dropdown-content">
-                        <a href="turkiye.html">Turkey</a>
-                        <a href="czech.html">Czechia</a>
-                        <a href="italy.html">Italy</a>
-                        <a href="portugal.html">Portugal</a>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-
+            <nav class="nav-container" id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-btn" aria-current="page">Home</a></li>
+                    <li><a href="about.html" class="nav-btn">About Us</a></li>
+                    <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
+                    <li><a href="activities.html" class="nav-btn">Activities</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="nav-btn dropdown-toggle" aria-controls="partnership-links" aria-expanded="false">Partnerships <span class="dropdown-arrow" aria-hidden="true"></span></button>
+                        <ul class="dropdown-content" id="partnership-links">
+                            <li><a href="turkiye.html">Turkey</a></li>
+                            <li><a href="czech.html">Czechia</a></li>
+                            <li><a href="italy.html">Italy</a></li>
+                            <li><a href="portugal.html">Portugal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="main-content" class="site-main" tabindex="-1">
 
         <section class="hero">
-            <h1>Digital Empathy: Raising Awareness and Fostering Cooperation Against Cyberbullying</h1>
-            <p>
-                An international Erasmus+ project dedicated to promoting safe, respectful, and empathetic behaviors in digital environments.
-                The project brings together students, teachers, and families to build awareness against cyberbullying, strengthen digital citizenship skills, and foster transnational cooperation.
-            </p>
-            <a class="hero-action" href="#digital-toolkit">Explore the Digital Toolkit</a>
+            <div class="hero-copy">
+                <h1>Digital Empathy <span>Raising Awareness and Fostering Cooperation Against Cyberbullying</span></h1>
+                <p>
+                    An international Erasmus+ project dedicated to promoting safe, respectful, and empathetic behaviors in digital environments.
+                    The project brings together students, teachers, and families to build awareness against cyberbullying, strengthen digital citizenship skills, and foster transnational cooperation.
+                </p>
+                <a class="action action-primary" href="#digital-toolkit">Explore the Digital Toolkit</a>
+            </div>
+            <img class="hero-image" src="img/digital-empathy-hero.webp" alt="" width="1000" height="1250" fetchpriority="high">
         </section>
 
         <section class="info-teaser">
@@ -111,65 +112,37 @@
         <section class="activities-section" aria-labelledby="activities-heading">
             <h2 id="activities-heading">Learning and resources</h2>
 
-            <div class="cards-container">
+            <div class="audience-list">
 
-                <a href="activities.html#students" class="role-card card-students">
+                <a href="activities.html#students" class="audience-link">
                     <div>
-                        <div class="icon-wrapper">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                <circle cx="9" cy="7" r="4"></circle>
-                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                            </svg>
-                        </div>
                         <h3>For Students</h3>
                         <p>Explore engaging workshops, real-world case studies, and learn how to protect yourself and your friends in the digital world.</p>
                     </div>
-                    <div class="btn-arrow">Go to Activities</div>
+                    <span class="audience-action">Go to Activities</span>
                 </a>
 
-                <a href="activities.html#teachers" class="role-card card-teachers">
+                <a href="activities.html#teachers" class="audience-link">
                     <div>
-                        <div class="icon-wrapper">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
-                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
-                            </svg>
-                        </div>
                         <h3>For Teachers</h3>
                         <p>Discover educational resources and toolkits that strengthen educators' pedagogical knowledge in digital empathy, peer dynamics, and digital citizenship.</p>
                     </div>
-                    <div class="btn-arrow">Go to Activities</div>
+                    <span class="audience-action">Go to Activities</span>
                 </a>
 
-                <a href="activities.html#parents" class="role-card card-parents">
+                <a href="activities.html#parents" class="audience-link">
                     <div>
-                        <div class="icon-wrapper">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round">
-                                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                                <circle cx="8.5" cy="7" r="4"></circle>
-                                <line x1="20" y1="8" x2="20" y2="14"></line>
-                                <line x1="23" y1="11" x2="17" y2="11"></line>
-                            </svg>
-                        </div>
                         <h3>For Parents</h3>
                         <p>Learn to recognize early warning signs of cyberbullying, implement healthy online habits at home, and support your child effectively.</p>
                     </div>
-                    <div class="btn-arrow">Go to Activities</div>
+                    <span class="audience-action">Go to Activities</span>
                 </a>
 
             </div>
         </section>
 
         <section class="toolkit-section" id="digital-toolkit" aria-labelledby="toolkit-heading">
-            <p class="eyebrow">Project outputs · 8 downloadable PDFs</p>
+            <p class="eyebrow">8 downloadable PDFs</p>
             <h2 id="toolkit-heading">Multilingual Digital Toolkit</h2>
             <p class="toolkit-intro">Ready-to-use resources for teachers and students to recognise cyberbullying, practise safe digital behaviour, and create awareness campaigns. Activities are available in English and Portuguese.</p>
 
@@ -195,7 +168,7 @@
                     <p>Explore scenarios, discuss peer support and practise responding to cyberbullying safely.</p>
                     <div class="toolkit-links">
                         <a class="toolkit-link" href="docs/toolkit/en/activity-1-cyberbullying.pdf" download aria-label="English (PDF) — Download Activity 1: Strategies to Cope with Cyberbullying">English <span>PDF</span></a>
-                    <a class="toolkit-link" href="docs/toolkit/pt/activity-1-cyberbullying.pdf" download lang="pt" hreflang="pt" aria-label="Português (PDF) — Descarregar Atividade 1: Estratégias para lidar com o cyberbullying">Português <span>PDF</span></a>
+                        <a class="toolkit-link" href="docs/toolkit/pt/activity-1-cyberbullying.pdf" download lang="pt" hreflang="pt" aria-label="Português (PDF) — Descarregar Atividade 1: Estratégias para lidar com o cyberbullying">Português <span>PDF</span></a>
                     </div>
                 </article>
                 <article class="toolkit-card">
@@ -204,7 +177,7 @@
                     <p>Recognise online risks and work together to design a digital safety poster.</p>
                     <div class="toolkit-links">
                         <a class="toolkit-link" href="docs/toolkit/en/activity-2-digital-safety.pdf" download aria-label="English (PDF) — Download Activity 2: Promoting Safe Digital Behaviour">English <span>PDF</span></a>
-                    <a class="toolkit-link" href="docs/toolkit/pt/activity-2-digital-safety.pdf" download lang="pt" hreflang="pt" aria-label="Português (PDF) — Descarregar Atividade 2: Promover o comportamento digital seguro">Português <span>PDF</span></a>
+                        <a class="toolkit-link" href="docs/toolkit/pt/activity-2-digital-safety.pdf" download lang="pt" hreflang="pt" aria-label="Português (PDF) — Descarregar Atividade 2: Promover o comportamento digital seguro">Português <span>PDF</span></a>
                     </div>
                 </article>
                 <article class="toolkit-card">
@@ -213,7 +186,7 @@
                     <p>Design a digital awareness campaign to promote respect and stand against cyberbullying.</p>
                     <div class="toolkit-links">
                         <a class="toolkit-link" href="docs/toolkit/en/activity-3-digital-campaign.pdf" download aria-label="English (PDF) — Download Activity 3: Creating a Digital Campaign">English <span>PDF</span></a>
-                    <a class="toolkit-link" href="docs/toolkit/pt/activity-3-digital-campaign.pdf" download lang="pt" hreflang="pt" aria-label="Português (PDF) — Descarregar Atividade 3: Criar uma campanha digital">Português <span>PDF</span></a>
+                        <a class="toolkit-link" href="docs/toolkit/pt/activity-3-digital-campaign.pdf" download lang="pt" hreflang="pt" aria-label="Português (PDF) — Descarregar Atividade 3: Criar uma campanha digital">Português <span>PDF</span></a>
                     </div>
                 </article>
             </div>
@@ -227,7 +200,7 @@
         </div>
     </footer>
 
-    <script src="gallery.js"></script>
+    <script src="gallery.js" defer></script>
 </body>
 
 </html>

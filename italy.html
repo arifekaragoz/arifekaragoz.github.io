@@ -53,39 +53,37 @@
 
 <body>
 
-    <header>
-        <a href="index.html" class="logo-container" aria-label="Home">
-            <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-img logo-project">
-            <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-img logo-eu">
-        </a>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="Digital Empathy home">
+                <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-project" width="1024" height="1024">
+                <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-eu" width="1600" height="533">
+            </a>
 
-        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-        </button>
+            <button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
 
-        <nav class="nav-container">
-            <ul class="nav-menu">
-                <li><a href="index.html" class="nav-btn">Home</a></li>
-                <li><a href="about.html" class="nav-btn">About Us</a></li>
-                <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
-                <li><a href="activities.html" class="nav-btn">Activities</a></li>
-                <li class="dropdown">
-                    <button type="button" class="nav-btn dropdown-toggle active" aria-haspopup="true" aria-expanded="false">Partnerships <span class="dropdown-arrow">▼</span></button>
-                    <div class="dropdown-content">
-                        <a href="turkiye.html">Turkey</a>
-                        <a href="czech.html">Czechia</a>
-                        <a href="italy.html">Italy</a>
-                        <a href="portugal.html">Portugal</a>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-
+            <nav class="nav-container" id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-btn">Home</a></li>
+                    <li><a href="about.html" class="nav-btn">About Us</a></li>
+                    <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
+                    <li><a href="activities.html" class="nav-btn">Activities</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="nav-btn dropdown-toggle active" aria-controls="partnership-links" aria-expanded="false">Partnerships <span class="dropdown-arrow" aria-hidden="true"></span></button>
+                        <ul class="dropdown-content" id="partnership-links">
+                            <li><a href="turkiye.html">Turkey</a></li>
+                            <li><a href="czech.html">Czechia</a></li>
+                            <li><a href="italy.html" aria-current="page">Italy</a></li>
+                            <li><a href="portugal.html">Portugal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main id="main-content" class="site-main" tabindex="-1">
         <section class="page-header">
             <h1>🇮🇹 Italy Partnership Materials</h1>
             <p>Erasmus+ mobility workshop outcomes, survey findings, posters, and educational presentations hosted by Istituto Comprensivo Pascoli in Benevento, Italy.</p>
@@ -94,7 +92,7 @@
         <!-- POSTERS & WORD CLOUDS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                     <circle cx="8.5" cy="8.5" r="1.5"></circle>
@@ -133,7 +131,7 @@
         <!-- SOCIAL MEDIA CARDS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                 </svg>
@@ -162,7 +160,7 @@
         <!-- SURVEY AND FIELD RESEARCH FINDINGS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <line x1="18" y1="20" x2="18" y2="10"></line>
                     <line x1="12" y1="20" x2="12" y2="4"></line>
@@ -201,7 +199,7 @@
         <!-- BENEVENTO MOBILITY PHOTOS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
                     <circle cx="8.5" cy="8.5" r="1.5"></circle>
@@ -372,7 +370,7 @@
         <!-- PRESENTATIONS AND EDUCATIONAL DOCUMENTS -->
         <section class="media-section">
             <h2 class="section-title">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                     <polyline points="14 2 14 8 20 8"></polyline>
@@ -386,7 +384,7 @@
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -394,16 +392,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Digital Citizenship as Part of Civic Education</div>
-                            <div class="doc-size">Digital Citizenship Education Presentation • PDF Document • 246 KB</div>
+                            <div class="doc-size">PDF Document • 246 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/civic.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/civic.pdf" class="action" download aria-label="Download Digital Citizenship as Part of Civic Education">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -411,16 +409,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Understanding Cyberbullying and Digital Skills</div>
-                            <div class="doc-size">Cyberbullying and Digital Skills Handbook (Benevento) • PDF Document • 3.7 MB</div>
+                            <div class="doc-size">PDF Document • 3.7 MB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/dealing.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/dealing.pdf" class="action" download aria-label="Download Understanding Cyberbullying and Digital Skills">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -428,16 +426,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Reading on Empathy Workshop</div>
-                            <div class="doc-size">Empathy Workshop Reading and Activity Text • PDF Document • 778 KB</div>
+                            <div class="doc-size">PDF Document • 778 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/empathy.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/empathy.pdf" class="action" download aria-label="Download Reading on Empathy Workshop">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -445,16 +443,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Erasmus+ Evaluation Questionnaire</div>
-                            <div class="doc-size">Project Evaluation and Feedback Questionnaire • PDF Document • 892 KB</div>
+                            <div class="doc-size">PDF Document • 892 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/evaluation.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/evaluation.pdf" class="action" download aria-label="Download Erasmus+ Evaluation Questionnaire">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -462,16 +460,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Explore Italy and Benevento</div>
-                            <div class="doc-size">Italy and Benevento Cultural Overview Presentation • PDF Document • 26.2 MB</div>
+                            <div class="doc-size">PDF Document • 26.2 MB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/explore.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/explore.pdf" class="action" download aria-label="Download Explore Italy and Benevento">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -479,16 +477,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Erasmus+ Evaluation Final Survey</div>
-                            <div class="doc-size">Final Evaluation Form • PDF Document • 132 KB</div>
+                            <div class="doc-size">PDF Document • 132 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/finale.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/finale.pdf" class="action" download aria-label="Download Erasmus+ Evaluation Final Survey">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -496,16 +494,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Getting to Know You and Your Habits</div>
-                            <div class="doc-size">Icebreaker and Digital Habits Questionnaire • PDF Document • 59 KB</div>
+                            <div class="doc-size">PDF Document • 59 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/questionnaire.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/questionnaire.pdf" class="action" download aria-label="Download Getting to Know You and Your Habits">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -513,16 +511,16 @@
                         </div>
                         <div>
                             <div class="doc-title">Cyberbullying Tools and Applications</div>
-                            <div class="doc-size">Pascoli Institute Digital Tools Presentation • PDF Document • 8.1 MB</div>
+                            <div class="doc-size">PDF Document • 8.1 MB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/tools.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/tools.pdf" class="action" download aria-label="Download Cyberbullying Tools and Applications">Download</a>
                 </div>
 
                 <div class="doc-item">
                     <div class="doc-info">
                         <div class="doc-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                                 <polyline points="14 2 14 8 20 8"></polyline>
@@ -530,10 +528,10 @@
                         </div>
                         <div>
                             <div class="doc-title">Group Activity: Amanda's Case – Cyberbullying</div>
-                            <div class="doc-size">Amanda's Case Workshop Activity Guide • PDF Document • 353 KB</div>
+                            <div class="doc-size">PDF Document • 353 KB</div>
                         </div>
                     </div>
-                    <a href="docs/italy/workshop.pdf" class="btn-download" download>Download</a>
+                    <a href="docs/italy/workshop.pdf" class="action" download aria-label="Download Group Activity: Amanda's Case – Cyberbullying">Download</a>
                 </div>
             </div>
         </section>
@@ -546,7 +544,7 @@
         </div>
     </footer>
 
-    <script src="gallery.js"></script>
+    <script src="gallery.js" defer></script>
 </body>
 
 </html>
