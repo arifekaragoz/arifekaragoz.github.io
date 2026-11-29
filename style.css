@@ -321,6 +321,12 @@ main {
     background: #243f6c;
 }
 
+.hero-action:focus-visible,
+.toolkit-link:focus-visible {
+    outline: 3px solid #254679;
+    outline-offset: 3px;
+}
+
 /* Multilingual toolkit */
 .toolkit-section {
     background: var(--white);
