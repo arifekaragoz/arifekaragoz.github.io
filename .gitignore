@@ -1,0 +1,8 @@
+# Original delivery archive; the individual PDFs are versioned in docs/toolkit/.
+/multilingual-digital-toolkit.zip
+
+# Local editor and Python validation artifacts.
+*.swp
+*~
+__pycache__/
+.DS_Store

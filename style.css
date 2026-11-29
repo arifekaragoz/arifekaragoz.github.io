@@ -307,6 +307,126 @@ main {
     margin: 0 auto;
 }
 
+.hero-action {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 12px 24px;
+    border-radius: var(--radius-small);
+    color: var(--white);
+    background: #31568e;
+    font-weight: 700;
+}
+
+.hero-action:hover {
+    background: #243f6c;
+}
+
+/* Multilingual toolkit */
+.toolkit-section {
+    background: var(--white);
+    border: 1px solid #dce7f3;
+    border-radius: var(--radius-large);
+    padding: clamp(22px, 4vw, 48px);
+    box-shadow: var(--shadow-soft);
+    scroll-margin-top: 110px;
+}
+
+.eyebrow {
+    color: #31568e;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.toolkit-section h2 {
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    line-height: 1.2;
+    margin: 8px 0 12px;
+}
+
+.toolkit-intro {
+    color: var(--text-light);
+    max-width: 72ch;
+}
+
+.toolkit-subheading {
+    margin: 28px 0 12px;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.language-label {
+    font-size: 0.85rem;
+    color: #31568e;
+    background: var(--primary-light);
+    border-radius: 6px;
+    padding: 2px 10px;
+}
+
+.toolkit-guides,
+.toolkit-activities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 16px;
+}
+
+.toolkit-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    padding: 20px;
+    background: #f7fafd;
+    border: 1px solid #dce7f3;
+    border-radius: var(--radius-small);
+}
+
+.toolkit-card h4 {
+    font-size: 1.15rem;
+    line-height: 1.35;
+}
+
+.toolkit-card p:not(.eyebrow) {
+    color: var(--text-light);
+    flex: 1;
+}
+
+.toolkit-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.toolkit-link {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid #a9c1e3;
+    border-radius: 8px;
+    background: var(--white);
+    color: #254679;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.toolkit-link:hover {
+    background: var(--primary-light);
+    text-decoration: underline;
+}
+
+.toolkit-link span {
+    color: var(--text-light);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
 .info-teaser {
     background-color: var(--white);
     border-radius: var(--radius-medium);
