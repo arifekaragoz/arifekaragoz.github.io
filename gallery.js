@@ -5,7 +5,7 @@ function initNavigation() {
     const dropdownToggle = header.querySelector('.dropdown-toggle');
     const dropdown = header.querySelector('.dropdown');
     const links = document.getElementById('partnership-links');
-    const mobile = window.matchMedia('(max-width: 55rem)');
+    const mobile = window.matchMedia('(max-width: 67rem)');
 
     function setPartnerships(open) {
         dropdownToggle.setAttribute('aria-expanded', String(open));

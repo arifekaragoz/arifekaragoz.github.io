@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberbullying Prevention Quiz | Digital Empathy</title>
+    <meta name="description" content="Choose the student, parent or teacher quiz and explore six cyberbullying scenarios with feedback in five languages.">
+    <link rel="canonical" href="https://digitalempathy-erasmus.com/quiz.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cyberbullying Prevention Quiz | Digital Empathy">
+    <meta property="og:description" content="Choose the student, parent or teacher quiz and explore six cyberbullying scenarios with feedback in five languages.">
+    <meta property="og:url" content="https://digitalempathy-erasmus.com/quiz.html">
+    <meta property="og:image" content="https://digitalempathy-erasmus.com/img/logo2.png">
+    <link rel="icon" type="image/png" href="img/logo2.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="quiz.css">
+    <script src="quiz.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo-container" aria-label="Digital Empathy home">
+                <img src="img/logo2.png" alt="Digital Empathy Logo" class="logo-project" width="1024" height="1024">
+                <img src="img/logo1.png" alt="Co-funded by the European Union" class="logo-eu" width="1600" height="533">
+            </a>
+
+            <button type="button" class="menu-toggle" aria-controls="site-navigation" aria-expanded="false">Menu</button>
+
+            <nav class="nav-container" id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-btn">Home</a></li>
+                    <li><a href="about.html" class="nav-btn">About Us</a></li>
+                    <li><a href="cyber-bullying.html" class="nav-btn">Cyberbullying</a></li>
+                    <li><a href="activities.html" class="nav-btn">Activities</a></li>
+                    <li><a href="quiz.html" class="nav-btn" aria-current="page">Quiz</a></li>
+                    <li><a href="padlet.html" class="nav-btn">Padlet Wall</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="nav-btn dropdown-toggle" aria-controls="partnership-links" aria-expanded="false">Partnerships <span class="dropdown-arrow" aria-hidden="true"></span></button>
+                        <ul class="dropdown-content" id="partnership-links">
+                            <li><a href="turkiye.html">Turkey</a></li>
+                            <li><a href="czech.html">Czechia</a></li>
+                            <li><a href="italy.html">Italy</a></li>
+                            <li><a href="portugal.html">Portugal</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="site-main quiz-app" tabindex="-1">
+        <div class="quiz-interface" hidden>
+            <div class="topbar-inner">
+              <button type="button" class="brand" id="brandBtn">
+                <span class="brand-mark" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                    <path d="m9 12 2 2 4-4" />
+                  </svg>
+                </span>
+                <span class="brand-text" id="brandTitle">Stay Safe Online</span>
+              </button>
+
+              <div class="topbar-actions">
+                <button type="button" class="nav-link-btn" id="openHelpBtn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                  <span class="nav-link-label" id="helpNavLabel">Helplines</span>
+                </button>
+
+                <div class="lang-switcher" role="group" aria-label="Language selection" id="langSwitcher">
+                  <button type="button" class="lang-btn" data-lang="cs" aria-pressed="false" title="Čeština">CS</button>
+                  <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" title="English">EN</button>
+                  <button type="button" class="lang-btn" data-lang="it" aria-pressed="false" title="Italiano">IT</button>
+                  <button type="button" class="lang-btn" data-lang="pt-PT" aria-pressed="false" title="Português (Portugal)">PT-PT</button>
+                  <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false" title="Türkçe">TR</button>
+                </div>
+              </div>
+            </div>
+            <div class="quiz-main" id="appRoot"></div>
+            <div class="quiz-footer-note">
+                <span id="footerText"></span>
+                <span id="footerMeta"></span>
+            </div>
+            <dialog class="modal-dialog" id="helpModal" aria-labelledby="helpModalTitle">
+                <div class="modal-header">
+                  <div>
+                    <h2 class="modal-title" id="helpModalTitle">Helplines</h2>
+                    <p class="panel-subtitle" id="helpModalSubtitle" style="margin-bottom: 0;"></p>
+                  </div>
+                  <button type="button" class="modal-close" id="closeHelpBtn" aria-label="Close">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M18 6 6 18" />
+                      <path d="m6 6 12 12" />
+                    </svg>
+                  </button>
+                </div>
+                <div class="helpline-list" id="helpModalList"></div>
+                <p class="modal-note" id="helpModalEmergency"></p>
+            </dialog>
+        </div>
+        <noscript><h1>Cyberbullying prevention quiz</h1><p>Enable JavaScript to choose your role and answer the scenarios.</p></noscript>
+    </main>
+
+    <footer>
+        <div class="footer-note">
+            &copy; 2026 Digital Empathy - Erasmus+ Project. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="gallery.js" defer></script>
+</body>
+
+</html>

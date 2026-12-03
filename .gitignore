@@ -1,5 +1,6 @@
-# Original delivery archive; the individual PDFs are versioned in docs/toolkit/.
+# Delivery archives. The toolkit PDFs and interactive quiz are versioned separately.
 /multilingual-digital-toolkit.zip
+/interactive-element.zip
 
 # Local editor and Python validation artifacts.
 *.swp
