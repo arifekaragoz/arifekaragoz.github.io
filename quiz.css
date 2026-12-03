@@ -343,14 +343,15 @@
 
 .role-topics li {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
 }
 
 .role-topics li::before {
-  content: "•";
-  color: var(--accent);
-  font-weight: 700;
+  content: "";
+  flex: none;
+  border: 0.16em solid var(--accent);
+  border-radius: 50%;
 }
 
 .role-cta {
