@@ -3,7 +3,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://digitalempathy-erasmus.com/index.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,7 +11,7 @@
   <!-- About -->
   <url>
     <loc>https://digitalempathy-erasmus.com/about.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -19,7 +19,7 @@
   <!-- Cyberbullying -->
   <url>
     <loc>https://digitalempathy-erasmus.com/cyber-bullying.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -27,7 +27,15 @@
   <!-- Activities -->
   <url>
     <loc>https://digitalempathy-erasmus.com/activities.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Awareness Videos -->
+  <url>
+    <loc>https://digitalempathy-erasmus.com/awareness-videos.html</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -35,7 +43,7 @@
   <!-- Quiz -->
   <url>
     <loc>https://digitalempathy-erasmus.com/quiz.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -43,7 +51,7 @@
   <!-- Padlet Wall -->
   <url>
     <loc>https://digitalempathy-erasmus.com/padlet.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -51,7 +59,7 @@
   <!-- Partnerships: Turkiye -->
   <url>
     <loc>https://digitalempathy-erasmus.com/turkiye.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -59,7 +67,7 @@
   <!-- Partnerships: Italy -->
   <url>
     <loc>https://digitalempathy-erasmus.com/italy.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -67,7 +75,7 @@
   <!-- Partnerships: Portugal -->
   <url>
     <loc>https://digitalempathy-erasmus.com/portugal.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -75,7 +83,7 @@
   <!-- Partnerships: Czechia -->
   <url>
     <loc>https://digitalempathy-erasmus.com/czech.html</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
