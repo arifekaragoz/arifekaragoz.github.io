@@ -61,8 +61,8 @@ function initNavigation() {
 }
 
 function initGallery() {
-    const images = [...document.querySelectorAll('.media-card img, img.image')];
-    if (!images.length || typeof HTMLDialogElement === 'undefined') return;
+    const grids = [...document.querySelectorAll('.media-grid')].filter(grid => grid.querySelector('.image-link'));
+    if (!grids.length || typeof HTMLDialogElement === 'undefined') return;
 
     const modal = document.createElement('dialog');
     modal.className = 'lightbox-modal';
@@ -87,7 +87,6 @@ function initGallery() {
     const previous = modal.querySelector('.prev');
     const next = modal.querySelector('.next');
     const close = modal.querySelector('.close');
-    const groups = new Map();
 
     let activeGroup;
     let activeIndex;
@@ -96,34 +95,27 @@ function initGallery() {
 
     function showImage(index) {
         activeIndex = (index + activeGroup.length) % activeGroup.length;
-        const item = activeGroup[activeIndex];
-        image.src = item.image.currentSrc || item.image.src;
-        image.alt = item.image.alt;
-        caption.textContent = item.caption;
+        const link = activeGroup[activeIndex];
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        caption.textContent = link.closest('.media-card').querySelector('.caption')?.textContent.trim() || image.alt;
         const singleImage = activeGroup.length === 1;
         previous.hidden = next.hidden = counter.hidden = singleImage;
         counter.textContent = `${activeIndex + 1} / ${activeGroup.length}`;
     }
 
-    for (const thumbnail of images) {
-        const card = thumbnail.closest('.media-card');
-        const text = card?.querySelector('.caption')?.textContent.trim() || thumbnail.alt;
-        const key = thumbnail.closest('.media-grid, .reading-sections') || thumbnail;
-        if (!groups.has(key)) groups.set(key, []);
-        const group = groups.get(key);
-        const index = group.length;
-        group.push({ image: thumbnail, caption: text });
-
+    for (const grid of grids) {
+        const group = [...grid.querySelectorAll('.image-link')];
         const trigger = document.createElement('button');
         trigger.type = 'button';
-        trigger.className = 'gallery-trigger';
-        trigger.setAttribute('aria-label', `View image: ${text}`);
-        thumbnail.before(trigger);
-        trigger.append(thumbnail);
+        trigger.className = 'action gallery-trigger';
+        trigger.textContent = 'Browse gallery';
+        trigger.setAttribute('aria-haspopup', 'dialog');
+        grid.before(trigger);
         trigger.addEventListener('click', () => {
             opener = trigger;
             activeGroup = group;
-            showImage(index);
+            showImage(0);
             modal.showModal();
             document.body.classList.add('gallery-open');
         });
